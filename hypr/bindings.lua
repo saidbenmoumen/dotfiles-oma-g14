@@ -90,10 +90,12 @@ o.bind("SUPER + SHIFT + M", "Omarchy Spotify", "omarchy shell -q quickshell.spot
 hl.unbind("SUPER + SHIFT + code:201")
 o.bind("SUPER + SHIFT + code:201", "Hex Dictation Toggle", "hex dictation toggle")
 
+o.bind("SUPER + H", "Hex Dictation Toggle", "hex dictation toggle")
+
 
 -- Dictation keys from before Alt + Space and Right Alt became the defaults.
 -- Remove these lines to give the keys back to applications.
 if o.dictation_installed and o.dictation_installed() then
-  o.bind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
+  o.rebind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
   o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)", "omarchy-dictation stop")
 end
