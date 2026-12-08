@@ -1,0 +1,19 @@
+# Ignore everything
+*
+
+!.gitignore
+
+!hypr
+!hypr/**
+
+!ghostty
+!ghostty/config
+
+!nvim
+!nvim/**
+
+!.opencode
+!.opencode/**
+
+!opencode
+!opencode/**
