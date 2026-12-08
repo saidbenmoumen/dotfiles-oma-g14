@@ -1,0 +1,1 @@
+/home/kero/.agents/AGENTS.md

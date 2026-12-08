@@ -5,7 +5,7 @@
     "view": "auto"
   },
   "session": {
-    "sidebar": "hide",
+    "sidebar": "auto",
     "scrollbar": false,
     "thinking": "hide",
     "permissions": "autoaccept"
@@ -18,5 +18,6 @@
   },
   "theme": {
     "name": "system"
-  }
+  },
+  "plugins": ["./herdr-opencode"]
 }
