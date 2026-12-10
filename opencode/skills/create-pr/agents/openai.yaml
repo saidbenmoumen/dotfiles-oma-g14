@@ -1,0 +1,3 @@
+interface:
+  display_name: "Create PR"
+  short_description: "Write concise PRs; show media only for final UI changes"
