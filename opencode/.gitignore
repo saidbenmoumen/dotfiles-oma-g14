@@ -1,2 +1,6 @@
-service.json
-node_modules
+*
+!cli.json
+!AGENTS.md
+!.gitignore
+!opencode.jsonc
+!tui.jsonc
